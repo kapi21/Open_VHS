@@ -1,6 +1,6 @@
 # ROADMAP — ST_VHS (VHS España 80s Converter)
 
-_Última actualización: 2026-03-12_
+_Última actualización: 2026-12-03_
 
 Objetivo del producto: que un capítulo moderno se sienta como un VHS grabado de la tele española de los 80/90, listo para una Trinitron 4:3.
 
@@ -54,8 +54,9 @@ Objetivo del producto: que un capítulo moderno se sienta como un VHS grabado de
 - [ ] **Preset “Trinitron”** vs **“VHS doméstico”** vs **“Emisión TVE”**
 - [ ] **Export MKV** además de MP4 (útil para Plex/Kodi local)
 
-## Fase 5 — UI / empaque Windows _(prioridad media-baja)_
+## Fase 5 — UI / empaque Windows _(prioridad alta ahora)_
 
+- [ ] **Pulir interfaz Apple-feel** (espaciado, tipografía, densidad, estados vacíos, feedback) — **siguiente**
 - [ ] **Tema visual “magnetoscopio”** (LED, botones PLAY/STOP/EJECT)
 - [ ] **Vista previa** de 5–10 s antes del render completo
 - [x] **Cancelar conversión** con botón (hecho en sesión 1)
@@ -92,7 +93,8 @@ Objetivo del producto: que un capítulo moderno se sienta como un VHS grabado de
 1. ~~Progreso real + Cancelar + presets~~ ✅
 2. ~~Intros opcionales + nieve/azul de canal~~ ✅
 3. ~~Cola multiarchivo + carpeta de salida + UI Apple~~ ✅
-4. **Tracking / croma / jitter** (resto Fase 1) + OSD VHS
+4. **Pulir interfaz** (Apple-feel: espaciado, tipografía, estados vacíos, feedback UX) — prioridad del usuario
+5. **Tracking / croma / jitter** (resto Fase 1) + OSD VHS
 
 ---
 
