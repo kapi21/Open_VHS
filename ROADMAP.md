@@ -13,6 +13,7 @@ Objetivo del producto: que un capítulo moderno se sienta como un VHS grabado de
 - [x] Pipeline PAL 720×576 @ 25 fps, crop 4:3, filtros VHS básicos
 - [x] Audio `-3dB`, H.264 + AAC
 - [x] Hardening: hilos seguros, cancelación al cerrar, overwrite, docs
+- [x] Release **v1.2-alpha** — https://github.com/kapi21/Open_VHS/releases/tag/v1.2-alpha
 
 ---
 
