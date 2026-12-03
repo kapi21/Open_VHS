@@ -1,24 +1,20 @@
-# 🎬 Prueba Final VHS (Sin Intros) - Resultados
+# Prueba VHS Converter - Resultados
 
-## Versión Simplificada
-La aplicación ha sido modificada para **eliminar completamente el sistema de intros** y centrarse 100% en la calidad de la conversión.
+## Versión actual
+Conversión directa a VHS (sin intros). GUI + CLI.
 
-### Resultado de la Prueba
-**VHS_DIRECTO.mp4** (30 segundos) generado exitosamente sin errores.
-
-### Especificaciones Confirmadas
+### Especificaciones
 | Parámetro | Valor |
 |-----------|-------|
-| 📏 Aspect Ratio | **4:3 (Center Crop)** ✅ |
-| 📺 Resolución | **720x576 (PAL)** ✅ |
-| 🎞️ FPS | **25 fps** ✅ |
-| 🔊 Audio | **-3dB Normalizado** ✅ |
-| 🎨 Estética | **Saturación -25%, Ruido, Desenfoque** ✅ |
+| Aspect Ratio | 4:3 (scale cover + crop + `-aspect 4:3`) |
+| Resolución | 720x576 (PAL) |
+| FPS | 25 |
+| Audio | `-3dB` (volume) |
+| Estética | Saturación -25%, ruido, unsharp |
 
----
-
-## 🔧 Cómo usar
-1. Doble clic en **VHS_Converter.bat**
-2. Arrastra tu archivo MKV
-3. Clic en "CONVERTIR"
-4. Listo! Video directo a VHS sin complicaciones.
+## Cómo probar
+```bat
+VHS_Converter.bat
+test_converter.bat "ruta\video.mkv"
+python vhs_converter.py --test "ruta\video.mkv"
+```
