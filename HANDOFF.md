@@ -9,8 +9,9 @@ _Última actualización: 2026-12-03_
 Convertir vídeos a estética VHS española 80s (PAL 720x576@25fps, 4:3) para TV Sony Trinitron, con GUI Tkinter drag & drop y CLI.
 
 ## Estado
-- Repo: `https://github.com/kapi21/Open_VHS.git` · rama `master` · commit `e417e6b` (al día con origin).
-- Hecho: motor estable; presets; progreso/cancelar; canal+intros; cola multiarchivo; salida configurable; launcher sin CMD; icono VHS.
+- Repo: `https://github.com/kapi21/Open_VHS.git` · rama `master`.
+- Release: `releases/ST_VHS-1.2-alpha.zip` (v1.2-alpha).
+- Hecho: motor estable; presets; progreso/cancelar; canal+intros; cola; launcher sin CMD; icono VHS; zip de release.
 - Pendiente (prioridad #1): **Pulir la interfaz** (Apple-feel real: espaciado, tipografía, estados vacíos, feedback, densidad, detalles UX).
 - Después: tracking/croma/jitter + OSD (resto fidelidad VHS / ROADMAP fase 1–2).
 - Bloqueos / dudas: Ninguno.

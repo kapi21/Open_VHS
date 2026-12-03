@@ -7,3 +7,5 @@ __pycache__/
 build/
 dist/
 ._python_which.txt
+# Carpeta descomprimida de release; el .zip sí se versiona
+releases/*/
